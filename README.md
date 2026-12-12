@@ -63,7 +63,6 @@ The original implementation imports the course-provided `phase2_csp.csp_problem`
 
 The repository is a source-code portfolio excerpt, not an independently runnable package. To run it, place the scheduler in the corresponding directory of the original course environment with its required simulator, map and scenario files. The recovered upload lacks a complete runtime and checker, so execution and optimality have not been independently verified.
 
-The unfinished Phase 1 search algorithms, instructor-provided framework, and visualization script are not redistributed here.
 
 ## Skills demonstrated
 
@@ -71,4 +70,4 @@ Python programming, constraint satisfaction, recursive search, backtracking, bra
 
 ## Academic context
 
-American University of Sharjah (AUS) — Artificial Intelligence coursework. This is an academic project excerpt; public redistribution is subject to course and team permissions.
+American University of Sharjah (AUS) — Artificial Intelligence coursework. 
