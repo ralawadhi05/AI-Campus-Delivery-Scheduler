@@ -6,7 +6,7 @@ A Python-based artificial intelligence coursework project focused on scheduling 
 
 The scheduler determines the order in which a robot should pick up and drop off deliveries while respecting operational constraints. The objective is to find a feasible schedule with the lowest total route cost.
 
-This repository showcases the Phase 2 scheduling implementation from a larger campus delivery assignment, rather than the complete robot simulation.
+This repository showcases the Phase 2 scheduling implementation from a larger campus delivery assignment
 
 ## Technical approach
 
