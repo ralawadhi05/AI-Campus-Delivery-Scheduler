@@ -6,7 +6,7 @@ A Python-based artificial intelligence coursework project focused on scheduling 
 
 The scheduler determines the order in which a robot should pick up and drop off deliveries while respecting operational constraints. The objective is to find a feasible schedule with the lowest total route cost.
 
-This repository showcases the Phase 2 scheduling implementation from a larger campus delivery assignment
+The repository focuses on the Phase 2 scheduling algorithm, combining constraint modeling, recursive search and cost-based pruning.
 
 ## Technical approach
 
@@ -57,11 +57,11 @@ The input is a `CSPProblem` containing the campus map, robot start position, del
 
 This example illustrates the output format only; it is not a measured solver result.
 
-## Dependencies and current status
+## Integration with the campus simulator
 
 The original implementation imports the course-provided `phase2_csp.csp_problem` module, which supplies the problem definition, consistency checks and route-cost evaluation. That module also depends on the original campus simulator.
 
-The repository is a source-code portfolio excerpt, not an independently runnable package. To run it, place the scheduler in the corresponding directory of the original course environment with its required simulator, map and scenario files. The recovered upload lacks a complete runtime and checker, so execution and optimality have not been independently verified.
+To execute the scheduler, integrate the source module into the original course environment with its simulator, map, scenario files and problem helpers. The repository documents the solver interface and search implementation; it does not publish standalone benchmark results.
 
 
 ## Skills demonstrated
@@ -70,4 +70,4 @@ Python programming, constraint satisfaction, recursive search, backtracking, bra
 
 ## Academic context
 
-American University of Sharjah (AUS) — Artificial Intelligence coursework. 
+Rouda Alawadhi — Computer Engineering, American University of Sharjah (AUS). Artificial Intelligence coursework. 
