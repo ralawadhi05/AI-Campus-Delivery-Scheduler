@@ -1,6 +1,8 @@
 # AI Campus Delivery Scheduler
 
-A Python-based artificial intelligence coursework project focused on scheduling deliveries for a campus robot using a Constraint Satisfaction Problem (CSP).
+**Python · Artificial Intelligence · Constraint Satisfaction · Combinatorial Optimization**
+
+A constraint-based planning algorithm that searches for a minimum-cost feasible sequence of pickup and drop-off actions for a campus delivery robot. The engineering challenge is to coordinate multiple deliveries under capacity, ordering, deadline and route-cost constraints without exhaustively exploring every invalid sequence.
 
 ## Project overview
 
@@ -37,10 +39,22 @@ flowchart TD
     F --> C
 ```
 
+## Algorithm engineering
+
+| Design decision | Benefit |
+|---|---|
+| Separate pickup and drop-off tracking sets | Rejects repeated actions before deeper search |
+| Incremental consistency checking | Rejects infeasible partial schedules early |
+| Best-cost tracking | Retains the strongest complete solution encountered |
+| Closed-trip cost bound | Avoids exploring branches that cannot improve the incumbent, assuming nonnegative remaining costs |
+| Explicit state rollback | Restores search state before evaluating alternative actions |
+
+The solver raises a clear exception when no feasible schedule is found. The worst-case search remains combinatorial; pruning improves the explored search space rather than guaranteeing polynomial runtime.
+
 ## Repository contents
 
-- `phase2_csp/csp_scheduler.py` — original scheduling implementation.
-- `README.md` — project methodology, interface and limitations.
+- [csp_scheduler.py](phase2_csp/csp_scheduler.py) — original scheduling implementation.
+- `README.md` — project methodology, solver interface and integration instructions.
 
 ## Solver interface
 
